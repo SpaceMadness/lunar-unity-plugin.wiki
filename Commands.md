@@ -22,6 +22,9 @@ class Cmd_doSomething : CCommand
 }
 ```
 
+### Play Mode Only Commands
+To make command only available in the Play Mode, use `CPlayModeCommand` as a base class
+
 ## Custom Commands Examples:
 
 - Command with no args:
