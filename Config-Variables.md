@@ -84,3 +84,36 @@ You can get the current variable value using one of the getter-properties:
 * `.Vector2Value` - `UnityEngine.Vector2` value or `default(Vector2)` is not applicable
 * `.Vector3Value` - `UnityEngine.Vector3` value or `default(Vector3)` is not applicable
 * `.Vector4Value` - `UnityEngine.Vector4` value or `default(Vector4)` is not applicable
+
+## Toggling Boolean Value
+You can quickly toggle boolean variable with toggle command:
+```
+> c_bool
+  c_bool is:"0" default:"0"
+> toggle c_bool
+> c_bool
+  c_bool is:"1" default:"0"
+```
+`Tab` autocompletion is supported.
+
+## Resetting Variable
+You can reset variable to its default value using `reset` command:
+```
+> c_bool
+  c_bool is:"1" default:"0"
+> reset c_bool
+> c_bool
+  c_bool is:"0" default:"0"
+```
+`Tab` autocompletion is supported.
+
+## Resetting All Variables (use with caution)
+You can reset ALL variables to their default values using `reset` command:
+```
+> cvar_restart
+```
+Or only reset variables which names start with a prefix:
+```
+> cvar_restart c_vector
+```
+`Tab` autocompletion is supported.
