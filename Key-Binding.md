@@ -1,5 +1,6 @@
 # Hotkeys Binding
-Lunar Plugin supports key binding - assigning hot keys to commands and commands chains.
+Lunar Plugin supports key binding - assigning hot keys to commands and commands chains.  
+**Note:** Only works in the Game View and Scene View.
 
 ## Binding A Key
 Usage:
