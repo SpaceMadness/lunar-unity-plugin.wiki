@@ -85,6 +85,19 @@ You can get the current variable value using one of the getter-properties:
 * `.Vector3Value` - `UnityEngine.Vector3` value or `default(Vector3)` is not applicable
 * `.Vector4Value` - `UnityEngine.Vector4` value or `default(Vector4)` is not applicable
 
+## Listening For Variable Changes
+You can register delegates and get notified whenever the value is changed:
+```
+myVar.AddDelegate(delegate(CVar cvar)
+{
+	Debug.Log("New value is " + cvar.Value);
+});
+```
+Don't forget to remove the delegate to avoid memory leaks (would be changed to weak references in the future)
+```
+myVar.RemoveDelegates(target);
+```
+
 ## Toggling Boolean Value
 You can quickly toggle boolean variable with toggle command:
 ```
