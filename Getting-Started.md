@@ -1,12 +1,10 @@
 # Terminal Basics
 This is a quick overview of Lunar Plugin Terminal usage.  
-We're going to use `> ` to indicate a terminal prompt (actual command typing). 
+We're going to use `> ` to indicate a terminal prompt (actual command typing).  
+  
+To open Lunar Terminal use Editor's menu: Window ▶ Lunar ▶ Terminal
 
-## Open Terminal
-
-Use Editor's menu: Window ▶ Lunar ▶ Terminal
-
-## Commands
+## Using Commands
 
 ### Run a command
 Type command name with its options and arguments and then hit `Enter`:
@@ -46,3 +44,4 @@ Use `man` command to see command's manual page:
 
 You can chain multiple command together using `&&` syntax:  
 `> command1 && command2 "some argument" && command3` `↵`
+
