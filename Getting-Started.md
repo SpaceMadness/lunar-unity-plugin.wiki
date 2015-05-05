@@ -45,3 +45,5 @@ Use `man` command to see command's manual page:
 You can chain multiple command together using `&&` syntax:  
 `> command1 && command2 "some argument" && command3` `↵`
 
+## Commands History
+You can iterate through your commands's history with `↑` (up arrow) and `↓` (down arrow) keys.
