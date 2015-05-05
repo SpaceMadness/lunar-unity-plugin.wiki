@@ -47,3 +47,10 @@ You can chain multiple command together using `&&` syntax:
 
 ## Commands History
 You can iterate through your commands's history with `↑` (up arrow) and `↓` (down arrow) keys.
+
+## Navigation
+- `Ctrl+A` - go to the beginning of the line
+- `Ctrl+E` - go to the end of the line
+- `Ctrl+C` - clear the line
+- `Alt+→` - jump one word right
+- `Alt+←` - jump one word left
