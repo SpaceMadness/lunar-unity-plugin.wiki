@@ -2,12 +2,12 @@
 
 Config variable (cvar) represents a value you can change from the terminal window and save across play mode launches.  
   
-It's recommended to keep all your config variables in a single file: `Scripts/Vars.cs`
+It's recommended to keep all your config variables in a single file: `Scripts/CVars.cs`
 ```
 using LunarPlugin;
 
-...
-public static class Vars
+[CVarContainer]
+public static class CVars
 {
 	public static readonly CVar myVar = new CVar("myVar", 10);
 	...
@@ -22,10 +22,8 @@ The type of variable is derived from it's default value:
 using UnityEngine;
 using LunarPlugin;
 
-#if UNITY_EDITOR
-[UnityEditor.InitializeOnLoad] // doesn't look pretty but this is how it works now
-#endif
-public static class Vars
+[CVarContainer]
+public static class CVars
 {
 	public static readonly CVar c_int = new CVar("c_int", 10);
 	public static readonly CVar c_float = new CVar("c_float", 10.0f);
@@ -37,9 +35,7 @@ public static class Vars
 }
 ```
 
-**IMPORTANT:** You need to initialize `Vars` class before Unity runs the first frame of the game (at this point the values of all variables are loaded from the config file). The easiest way of doing that is to add `UnityEditor.InitializeOnLoad` attribute to the class.  
-
-This is a temporary solution and it will be replaced in the future release.
+**IMPORTANT:** You need to initialize `CVars` class before Unity runs the first frame of the game (at this point the values of all variables are loaded from the config file). The best way of doing that is to add `CVarContainer` attribute to the class.
 
 ## Listing Config Variables
 You can list all available variables with `cvarlist` command:
@@ -109,6 +105,12 @@ You can quickly toggle boolean variable with toggle command:
 ```
 `Tab` autocompletion is supported.
 
+## Toggling Boolean Value When Key/Mouse Is Pressed
+You can bind boolean variable to a key/mouse press: when binding key is pressed - the value is set to ```1```; when key is released - ```0```
+```
+> bind mouse1 +c_bool
+```
+
 ## Resetting Variable
 You can reset variable to its default value using `reset` command:
 ```
@@ -123,10 +125,10 @@ You can reset variable to its default value using `reset` command:
 ## Resetting All Variables (use with caution)
 You can reset ALL variables to their default values using `reset` command:
 ```
-> cvar_restart
+> resetAll
 ```
 Or only reset variables which names start with a prefix:
 ```
-> cvar_restart c_vector
+> resetAll c_v
 ```
 `Tab` autocompletion is supported.
