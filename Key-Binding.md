@@ -23,40 +23,34 @@ Focus Scene View and press `v`:
 ```
 ## List of supported keys
 ```
--            f1           joy3         num4
-,            f10          joy4         num5
-.            f11          joy5         num6
-/            f12          joy6         num7
-;            f13          joy7         num8
-[            f14          joy8         num9
-\            f15          joy9         numlock
-]            f2           k            o
-~            f3           kp_divide    p
-=            f4           kp_enter     pagedown
-0            f5           kp_equals    pageup
-1            f6           kp_minus     pause
-2            f7           kp_multiply  print
-3            f8           kp_period    q
-4            f9           kp_plus      r
-5            g            l            right
-6            h            left         rightalt
-7            home         leftalt      rightcmd
-8            i            leftcmd      rightctrl
-9            insert       leftctrl     rightshift
-a            j            leftshift    s
-b            joy0         m            scrolllock
-backspace    joy1         mouse0       space
-break        joy10        mouse1       t
-c            joy11        mouse2       tab
-capslock     joy12        mouse3       u
-d            joy13        mouse4       up
-delete       joy14        mouse5       v
-down         joy15        mouse6       w
-e            joy16        n            x
-end          joy17        num0         y
-enter        joy18        num1         z
-escape       joy19        num2
-f            joy2         num3
+> bind 
+-            delete       j            kp_period    numlock
+,            down         joy0         kp_plus      o
+.            e            joy1         l            p
+/            end          joy10        left         pagedown
+;            enter        joy11        leftalt      pageup
+[            escape       joy12        leftcmd      pause
+\            f            joy13        leftctrl     print
+]            f1           joy14        leftshift    q
+~            f10          joy15        m            r
+=            f11          joy16        mouse0       right
+0            f12          joy17        mouse1       rightalt
+1            f13          joy18        mouse2       rightcmd
+2            f14          joy19        mouse3       rightctrl
+3            f15          joy2         mouse4       rightshift
+4            f2           joy3         mouse5       s
+5            f3           joy4         mouse6       scrolllock
+6            f4           joy5         n            space
+7            f5           joy6         num0         t
+8            f6           joy7         num1         tab
+9            f7           joy8         num2         u
+a            f8           joy9         num3         up
+b            f9           k            num4         v
+backspace    g            kp_divide    num5         w
+break        h            kp_enter     num6         x
+c            home         kp_equals    num7         y
+capslock     i            kp_minus     num8         z
+d            insert       kp_multiply  num9
 ```
 ## Checking Current Key Binding
 ```
