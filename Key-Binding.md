@@ -23,38 +23,40 @@ Focus Scene View and press `v`:
 ```
 ## List of supported keys
 ```
-0               end             joy11           leftparen       plus
-1               equals          joy12           leftshift       print
-2               escape          joy13           leftwindows     q
-3               exclaim         joy14           less            question
-4               f               joy15           m               quote
-5               f1              joy16           menu            r
-6               f10             joy17           minus           return
-7               f11             joy18           mouse0          right
-8               f12             joy19           mouse1          rightalt
-9               f13             joy2            mouse2          rightapple
-a               f14             joy3            mouse3          rightbracket
-altgr           f15             joy4            mouse4          rightcommand
-ampersand       f2              joy5            mouse5          rightcontrol
-asterisk        f3              joy6            mouse6          rightparen
-at              f4              joy7            n               rightshift
-b               f5              joy8            num0            rightwindows
-backquote       f6              joy9            num1            s
-backslash       f7              k               num2            scrolllock
-backspace       f8              keypaddivide    num3            semicolon
-break           f9              keypadenter     num4            slash
-c               g               keypadequals    num5            space
-capslock        greater         keypadminus     num6            sysreq
-caret           h               keypadmultiply  num7            t
-clear           hash            keypadperiod    num8            tab
-colon           help            keypadplus      num9            u
-comma           home            l               numlock         underscore
-d               i               left            o               up
-delete          insert          leftalt         p               v
-dollar          j               leftapple       pagedown        w
-doublequote     joy0            leftbracket     pageup          x
-down            joy1            leftcommand     pause           y
-e               joy10           leftcontrol     period          z
+-            f1           joy3         num4
+,            f10          joy4         num5
+.            f11          joy5         num6
+/            f12          joy6         num7
+;            f13          joy7         num8
+[            f14          joy8         num9
+\            f15          joy9         numlock
+]            f2           k            o
+~            f3           kp_divide    p
+=            f4           kp_enter     pagedown
+0            f5           kp_equals    pageup
+1            f6           kp_minus     pause
+2            f7           kp_multiply  print
+3            f8           kp_period    q
+4            f9           kp_plus      r
+5            g            l            right
+6            h            left         rightalt
+7            home         leftalt      rightcmd
+8            i            leftcmd      rightctrl
+9            insert       leftctrl     rightshift
+a            j            leftshift    s
+b            joy0         m            scrolllock
+backspace    joy1         mouse0       space
+break        joy10        mouse1       t
+c            joy11        mouse2       tab
+capslock     joy12        mouse3       u
+d            joy13        mouse4       up
+delete       joy14        mouse5       v
+down         joy15        mouse6       w
+e            joy16        n            x
+end          joy17        num0         y
+enter        joy18        num1         z
+escape       joy19        num2
+f            joy2         num3
 ```
 ## Checking Current Key Binding
 ```
