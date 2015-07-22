@@ -23,7 +23,6 @@ Focus Scene View and press `v`:
 ```
 ## List of supported keys
 ```
-> bind 
 -            delete       j            kp_period    numlock
 ,            down         joy0         kp_plus      o
 .            e            joy1         l            p
