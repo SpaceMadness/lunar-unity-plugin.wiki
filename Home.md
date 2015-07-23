@@ -10,9 +10,9 @@ Welcome to the Lunar Plugin wiki!
 * [[Built-in Commands]] - some useful built-in commands.
 * [[Config Files]] - a quick overview of config files usage.
 * [[Assertions]] - TBD
-* [[Console And Logger]] - TBD
-* [[Sending Commands And Getting Remote Logs]] - TBD
-* [[Native iOS/Android]] - TBD
+* [[Console And Logger]] - TBA
+* [[Sending Commands And Getting Remote Logs]] - TBA
+* [[Native iOS/Android]] - TBA
 
 ## Best Practices
 // TBD
