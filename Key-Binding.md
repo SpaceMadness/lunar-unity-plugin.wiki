@@ -59,7 +59,7 @@ d            insert       kp_multiply  num9
 ## Checking All Keys Binding
 ```
 > bindlist
-  bind v "cvarlist"
+  bind v cvarlist
 ```
 
 ## Removing Current Key Binding
