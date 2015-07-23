@@ -5,7 +5,7 @@ Lunar Plugin ships with some built-in commands:
 ```
 > man cat
   Prints the content of a config file
-  usage: cat [-v|--verbose] [<filename>]
+  usage: cat [-e|--edit] <filename>
 ```
 
 - `clear`
