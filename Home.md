@@ -8,7 +8,7 @@ Welcome to the Lunar Plugin wiki!
 * [[Key Binding]] - how to bind commands to hot keys.
 * [[Command Aliases]] - how to alias (assign) a short name to a command (or command chain).
 * [[Built-in Commands]] - some useful built-in commands.
-* [[Config File]] - TBD
+* [[Config Files]] - a quick overview of config files usage.
 * [[Assertions]] - TBD
 * [[Console And Logger]] - TBD
 * [[Sending Commands And Getting Remote Logs]] - TBD
